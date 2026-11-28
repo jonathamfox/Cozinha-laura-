@@ -1,0 +1,8 @@
+{
+  "name": "Cozinha da Chefe Laura",
+  "description": "Jogo de culinária interativo onde a Chefe Laura prepara receitas reais de forma divertida e intuitiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

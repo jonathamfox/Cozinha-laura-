@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#E85D4A" />
+  <circle cx="256" cy="264" r="184" fill="#FAF7F2" />
+  <circle cx="256" cy="264" r="160" fill="none" stroke="#F6AD55" stroke-width="10" />
+  <!-- Chef Hat -->
+  <path
+    d="M174 268 C142 268, 128 226, 154 200 C170 184, 192 186, 202 192 C210 156, 240 142, 256 142 C272 142, 302 156, 310 192 C320 186, 342 184, 358 200 C384 226, 370 268, 338 268 L338 332 C338 342, 330 350, 320 350 L192 350 C182 350, 174 342, 174 332 Z"
+    fill="#FFFFFF"
+    stroke="#2D241E"
+    stroke-width="14"
+    stroke-linejoin="round"
+  />
+  <rect x="174" y="302" width="164" height="28" rx="8" fill="#F6AD55" stroke="#2D241E" stroke-width="10" />
+  <path d="M256 196 L264 214 L284 216 L269 229 L273 248 L256 238 L239 248 L243 229 L228 216 L248 214 Z" fill="#E85D4A" />
+</svg>
